@@ -1,0 +1,98 @@
+[
+ {
+  "foto": "engenheiro.webp",
+  "texto": "Engenheiro de capacete com telemóvel e plantas na obra",
+  "titulo": "A obra no telemóvel",
+  "app": "gestao-de-obras"
+ },
+ {
+  "foto": "pedreiro.webp",
+  "texto": "Pedreiro a assentar blocos numa casa em construção",
+  "titulo": "Cada trabalho, passo a passo",
+  "app": "gestao-de-obras"
+ },
+ {
+  "foto": "boutique.webp",
+  "texto": "Dona de uma loja de roupa a apontar num tablet",
+  "titulo": "Nenhum cliente esquecido",
+  "app": "avele"
+ },
+ {
+  "foto": "marceneiro.webp",
+  "texto": "Marceneiro a aparafusar dobradiças num móvel",
+  "titulo": "Das medidas à cotação",
+  "app": "orcamentos"
+ },
+ {
+  "foto": "fundacao.webp",
+  "texto": "Fundações e pilares de uma casa",
+  "titulo": "Do levantamento à entrega",
+  "app": "gestao-de-obras"
+ },
+ {
+  "foto": "fruta.webp",
+  "texto": "Vendedora de fruta a usar o telemóvel",
+  "titulo": "A sua ideia dá negócio?",
+  "app": "tihlo"
+ },
+ {
+  "foto": "acordo.webp",
+  "texto": "Duas pessoas a fechar um acordo à mesa",
+  "titulo": "Da proposta à venda",
+  "app": "avele"
+ },
+ {
+  "foto": "gruas.webp",
+  "texto": "Trabalhador numa estrutura entre gruas ao pôr do sol",
+  "titulo": "Prazos sempre à vista",
+  "app": "gestao-de-obras"
+ },
+ {
+  "foto": "fiscal.webp",
+  "texto": "Técnico de colete a tomar notas num caderno",
+  "titulo": "Notas que se arrumam",
+  "app": "jobar"
+ },
+ {
+  "foto": "oficina.webp",
+  "texto": "Oficina com roupeiros em montagem",
+  "titulo": "Roupeiros medidos e orçados",
+  "app": "orcamentos"
+ },
+ {
+  "foto": "escritorio.webp",
+  "texto": "Pessoa a trabalhar ao computador com gráficos",
+  "titulo": "Números antes de gastar",
+  "app": "tihlo"
+ },
+ {
+  "foto": "secretaria.webp",
+  "texto": "Montagem de uma secretária de escritório",
+  "titulo": "Do desenho ao preço",
+  "app": "orcamentos"
+ },
+ {
+  "foto": "contador.webp",
+  "texto": "Contador de electricidade à porta de casa",
+  "titulo": "Quantos dias de luz faltam",
+  "app": "energia-da-casa"
+ },
+ {
+  "foto": "telefone.webp",
+  "texto": "Pessoa ao telefone com a mesa cheia de papéis",
+  "titulo": "Menos papéis na mesa",
+  "app": "jobar"
+ },
+ {
+  "foto": "equipa.webp",
+  "texto": "Dois marceneiros a montar móveis",
+  "titulo": "Tarefas claras para a equipa",
+  "app": "gestao-de-obras"
+ },
+ {
+  "foto": "contrato.webp",
+  "texto": "Assinatura de um contrato",
+  "titulo": "Da cotação ao contrato",
+  "app": "orcamentos"
+ }
+]

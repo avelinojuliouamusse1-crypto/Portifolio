@@ -1,0 +1,7 @@
+dados/
+node_modules/
+*.sqlite*
+*.apk
+*.exe
+*.msi
+.env*

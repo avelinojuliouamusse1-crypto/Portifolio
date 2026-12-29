@@ -25,7 +25,11 @@ Ferramentas, Editar, Ficheiros e versões, Carregar versão. A antiga continua p
 Tudo em `dados/`: base, instaladores, imagens e uma cópia da base por dia (as últimas 14). As cópias não levam os instaladores nem as imagens e ficam no mesmo disco: copie a pasta `dados` inteira para outro sítio. Nunca a ponha na internet nem no GitHub.
 Cliente sem palavra-passe: Clientes, «Código para palavra-passe nova».
 
-## Pôr na internet
+## Cloudflare: só a parte pública
+O Cloudflare publica a pasta `site/`: páginas prontas com o catálogo, os contactos e as descargas gratuitas. Não tem contas, pedidos nem painel, e os instaladores pagos nunca lá entram.
+Para mudar o site: mude o que quiser no painel deste computador, corra `npm run site` e envie para o GitHub. O Cloudflare publica sozinho. Não edite `site/` à mão.
+
+## Pôr na internet completo, com contas e vendas
 Precisa de um servidor com Node.js, disco que não se apague e https (um VPS pequeno serve). Alojamento só de ficheiros não chega, por causa das contas e das descargas pagas. Variáveis: `PRUMO_URL=https://o-seu-endereco`, `PRUMO_PROXY=1` se houver um servidor à frente a tratar do https, `PRUMO_DADOS` e `PORT`. Crie a administração antes de abrir ao público.
 
 ## Por fazer

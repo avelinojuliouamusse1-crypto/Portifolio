@@ -4,5 +4,5 @@
   "private": true,
   "type": "module",
   "engines": { "node": ">=24" },
-  "scripts": { "start": "node servidor/servidor.mjs", "test": "node --test testes/*.test.mjs" }
+  "scripts": { "site": "node ferramentas/gerar-site.mjs", "start": "node servidor/servidor.mjs", "test": "node --test testes/*.test.mjs" }
 }

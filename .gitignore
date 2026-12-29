@@ -5,3 +5,5 @@ node_modules/
 *.exe
 *.msi
 .env*
+!site/ficheiros/**
+.wrangler/
